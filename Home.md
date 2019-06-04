@@ -1,6 +1,8 @@
 Welcome to the FindItEasy3D wiki!
 
 # Code description
+FindItEasy3D is an algorithm developed in [Rhino.Pyton](https://developer.rhino3d.com/guides/rhinopython/what-is-rhinopython/#where-can-you-use-python-in-rhino) which makes use of a 3D model of a masonry structure developed in [Rhino](https://www.rhino3d.com/) to generate an input file compatible with structural analysis softwares.
+
 # List of compatible softwares
-It provides the input file for [LiaBlock_3d](https://doi.org/10.1080/15583058.2018.1509155)
+The current version of the algorithm provides the input file for [LiaBlock_3d](https://doi.org/10.1080/15583058.2018.1509155) a software tool for Collapse Mechanism Analysis of masonry structures.
 # Benchmarks
