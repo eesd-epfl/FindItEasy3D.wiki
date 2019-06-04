@@ -6,10 +6,11 @@ FindItEasy3D is an algorithm developed in [Rhino.Pyton](https://developer.rhino3
 # List of compatible software
 The current version of the algorithm provides the input file for [LiaBlock_3d](https://doi.org/10.1080/15583058.2018.1509155) a software tool for Collapse Mechanism Analysis of masonry structure.
 # Benchmarks
+In order to verify the reliability of the algorithm, different case studies have been tested. The results obtained through the algorithm are consistent with those calculated manually, in terms of both load collapse multiplier and predicted failure mode. Thus, the algorithm is able to correctly detect all the contact interfaces drawn in the 3D model in Rhino. 
 <p align="center"> <img
 src="https://user-images.githubusercontent.com/51320592/58894990-45ef5b00-86f3-11e9-818e-da53fa47fda9.jpg" width="850" /> <\p>
 <p align="center">
-<i>Wall panel specimen S23, Rhino_3D model (left), LiABlock predicted failure mode (right)</i>
+<i>Wall panel specimen S23: Rhino_3D model (left), LiABlock predicted failure mode (right)</i>
 
 
 
