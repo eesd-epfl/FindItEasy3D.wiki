@@ -18,5 +18,5 @@ src="https://user-images.githubusercontent.com/51320592/58894990-45ef5b00-86f3-1
 
 # Acknowledgements
 
-We are grateful to Prof. Francesco Portioli (University of Naples Federico II) for his technical support in using LiABlock_3D and for providing us with examples of input file allowing us to validate the script.
+We are grateful to Prof. [Francesco Portioli](https://www.docenti.unina.it/#!/professor/4652414e434553434f2050414f4c4f20414e544f4e494f504f5254494f4c49505254464e433732503137483739334c/riferimenti) (University of Naples Federico II) for his technical support in using LiABlock_3D and for providing us with examples of input file allowing us to validate the script.
 
