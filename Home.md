@@ -9,6 +9,7 @@ As computational power increases the analysis of 3D simplified micro-models of e
 
 # Structure of the code
 The code comprises the following main blocks:
+
 1. 
 
 
@@ -19,7 +20,9 @@ The code comprises the following main blocks:
 The current version of the algorithm provides the input file for [LiaBlock_3D](https://doi.org/10.1080/15583058.2018.1509155) a software for the analysis of collapse mechanisms of masonry structure.
 
 # Benchmarking of the code 
-In order to verify the reliability of the code, different case studies have been tested. The results obtained through the algorithm are consistent with those calculated manually, in terms of both load collapse multiplier and predicted failure mode. Thus, the algorithm is able to correctly detect all the contact interfaces drawn in the 3D model in Rhino. 
+In order to verify the reliability of the code to derive the correct structural model, different case studies have been tested using the various structural analysis programs. --> I think this is a benchmarking that we can only do for LiABlock and for OpenSees (not for 3Dec because we do not have it)
+
+The results obtained through the algorithm are consistent with those calculated manually, in terms of both load collapse multiplier and predicted failure mode. Thus, the algorithm is able to correctly detect all the contact interfaces drawn in the 3D model in Rhino. 
 <p align="center"> <img
 src="https://user-images.githubusercontent.com/51320592/58894990-45ef5b00-86f3-11e9-818e-da53fa47fda9.jpg" width="850" /> <\p>
 <p align="center">
