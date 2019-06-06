@@ -17,7 +17,9 @@ The code comprises the following main blocks:
 
 
 # List of compatible structural analysis programs
-The current version of the algorithm provides the input file for [LiaBlock_3D](https://doi.org/10.1080/15583058.2018.1509155) a software for the analysis of collapse mechanisms of masonry structure.
+The current version of the algorithm provides the input file for the following structural analysis programs:
+* [LiaBlock_3D](https://doi.org/10.1080/15583058.2018.1509155) a software for the analysis of collapse mechanisms of masonry structure.
+* [3DEC](https://www.itascacg.com/software/3dec) a software for three-dimensional numerical modeling code for masonry
 
 # Benchmarking of the code 
 In order to verify the reliability of the code to derive the correct structural model, different case studies have been tested using the various structural analysis programs. --> I think this is a benchmarking that we can only do for LiABlock and for OpenSees (not for 3Dec because we do not have it)
@@ -28,8 +30,10 @@ src="https://user-images.githubusercontent.com/51320592/58894990-45ef5b00-86f3-1
 <p align="center">
 <i>Wall panel specimen S23: Rhino_3D model (left), LiABlock predicted failure mode (right)</i>
 
-# Limitations of the code
-
+# Further development of the code
+* Modeling of domes and arches
+* Possibility to use CAD programs to develop the 3D model
+* Implement an input file for OpenSees  
 # Example models
 
 # Acknowledgements
