@@ -1,22 +1,35 @@
 Welcome to the FindItEasy3D wiki!
 
-# Code description
-FindItEasy3D is an algorithm developed in [Rhino.Pyton](https://developer.rhino3d.com/guides/rhinopython/what-is-rhinopython/#where-can-you-use-python-in-rhino) which makes use of a 3D model of a masonry structure developed in [Rhino](https://www.rhino3d.com/) to generate an input file compatible with structural analysis software.
+# General description of the code
+FindItEasy3D is an algorithm developed in [Rhino.Pyton](https://developer.rhino3d.com/guides/rhinopython/what-is-rhinopython/#where-can-you-use-python-in-rhino) which makes use of a 3D model of a masonry structure developed in [Rhino](https://www.rhino3d.com/) to generate an input file for detailed micro-models using various structural analysis programs.
+
+# Why do we develop this code?
+As computational power increases the analysis of 3D simplified micro-models of entire masonry buildings becomes increasingly feasible. In simplified micro-models, the blocks are modelled as individual units while the mortar joints are represented by interfaces or zero-length springs. Rhino allows to create the geometry of such 3D models relatively easily and fast. What is missing is an algorithm that transforms the geometric model into a finite element or discrete element model that can be analysed with common structural analysis programs. 
+
+
+# Structure of the code
+The code comprises the following main blocks:
+1. 
+
 
 # How to use it
 
 
-# List of compatible software
+# List of compatible structural analysis programs
 The current version of the algorithm provides the input file for [LiaBlock_3D](https://doi.org/10.1080/15583058.2018.1509155) a software for the analysis of collapse mechanisms of masonry structure.
 
-# Benchmarks
-In order to verify the reliability of the algorithm, different case studies have been tested. The results obtained through the algorithm are consistent with those calculated manually, in terms of both load collapse multiplier and predicted failure mode. Thus, the algorithm is able to correctly detect all the contact interfaces drawn in the 3D model in Rhino. 
+# Benchmarking of the code 
+In order to verify the reliability of the code, different case studies have been tested. The results obtained through the algorithm are consistent with those calculated manually, in terms of both load collapse multiplier and predicted failure mode. Thus, the algorithm is able to correctly detect all the contact interfaces drawn in the 3D model in Rhino. 
 <p align="center"> <img
 src="https://user-images.githubusercontent.com/51320592/58894990-45ef5b00-86f3-11e9-818e-da53fa47fda9.jpg" width="850" /> <\p>
 <p align="center">
 <i>Wall panel specimen S23: Rhino_3D model (left), LiABlock predicted failure mode (right)</i>
 
+# Limitations of the code
+
+# Example models
+
 # Acknowledgements
 
-We are grateful to Prof. [Francesco Portioli](https://www.docenti.unina.it/#!/professor/4652414e434553434f2050414f4c4f20414e544f4e494f504f5254494f4c49505254464e433732503137483739334c/riferimenti) (University of Naples Federico II) for his technical support in using LiABlock_3D and for providing us with examples of input file allowing us to validate the script.
+We are grateful to Prof. [Francesco Portioli](https://www.docenti.unina.it/#!/professor/4652414e434553434f2050414f4c4f20414e544f4e494f504f5254494f4c49505254464e433732503137483739334c/riferimenti) (University of Naples Federico II) for his technical support in using LiABlock_3D and for providing us with examples of an input file allowing us to validate the script.
 
