@@ -10,16 +10,29 @@ As computational power increases the analysis of 3D simplified micro-models of e
 # Structure of the code
 The code comprises the following main blocks:
 
-1. 
-
+1. __Extract geometrical information from the Rhino model__
+   1. Select all the "Box type" elements
+   1. Assign an ID to each block 
+   1. Explode the selected blocks 
+   1. Extract dimensions, centre coordinates and volume 
+ 1. __Find contact pairs ID for all the faces for each block__   
+    1. <i>Define contact pairs for the faces in xy-plane
+    1. <i>Define contact pairs for the faces in yz-plane
+    1. <i>Define contact pairs for the faces in xz-plane
+  1. __Define and sort the coordinates of all the detected points__  
+     1. <i>Define and sort the contact points for each contact pair
+     1. <i>Define and sort the vertices coordinates
+   1. __Generate the input file__  
+      1. <i>LiaBlock_3D input file
+      1. <i>3DEC input file
 
 # How to use it
 
 
 # List of compatible structural analysis programs
 The current version of the algorithm provides the input file for the following structural analysis programs:
-* [LiaBlock_3D](https://doi.org/10.1080/15583058.2018.1509155) a software for the analysis of collapse mechanisms of masonry structure.
-* [3DEC](https://www.itascacg.com/software/3dec) a software for three-dimensional numerical modeling code for masonry
+* [LiaBlock_3D](https://doi.org/10.1080/15583058.2018.1509155) software for the analysis of collapse mechanisms of masonry structure.
+* [3DEC](https://www.itascacg.com/software/3dec) software for three-dimensional numerical modeling code for masonry
 
 # Benchmarking of the code 
 In order to verify the reliability of the code to derive the correct structural model, different case studies have been tested using the various structural analysis programs. --> I think this is a benchmarking that we can only do for LiABlock and for OpenSees (not for 3Dec because we do not have it)
