@@ -16,18 +16,19 @@ The code comprises the following main blocks:
    1. Explode the selected blocks 
    1. Extract dimensions, centre coordinates and volume 
  1. __Find contact pairs ID for all the faces for each block__   
-    1. <i>Define contact pairs for the faces in xy-plane
-    1. <i>Define contact pairs for the faces in yz-plane
-    1. <i>Define contact pairs for the faces in xz-plane
+    1. Define contact pairs for the faces in xy-plane
+    1. Define contact pairs for the faces in yz-plane
+    1. Define contact pairs for the faces in xz-plane
   1. __Define and sort the coordinates of all the detected points__  
-     1. <i>Define and sort the contact points for each contact pair
-     1. <i>Define and sort the vertices coordinates
+     1. Define and sort the contact points for each contact pair
+     1. Define and sort the vertices coordinates
    1. __Generate the input file__  
-      1. <i>LiaBlock_3D input file
-      1. <i>3DEC input file
+      1. LiaBlock_3D input file
+      1. 3DEC input file
 
 # How to use it
-
+As a first step, in order to run the algorithm, it is necessary to download and install [Rhino](https://www.rhino3d.com/). FindItEasy does not require to instal any other external library.
+In order to generate the input files, the user has to create the masonry structure as an assemblage of rigid blocks. These lasts are called "Box element" in Rhino, the user can create its structure using as many box elements as he wishes without any constraints about their relative location. Once the model is ready, the user simply needs to write "RunPythonscript" in the command bar and select "FindItEasy3D" in the proper folder. Doing so the algorithm will directly start asking for the used unit of measure, which can be: meter, centimetres or millimetres.     
 
 # List of compatible structural analysis programs
 The current version of the algorithm provides the input file for the following structural analysis programs:
