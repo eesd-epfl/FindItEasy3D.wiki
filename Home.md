@@ -28,7 +28,7 @@ The code comprises the following main blocks:
 
 # How to use it
 As a first step, in order to run the algorithm, it is necessary to download and install [Rhino](https://www.rhino3d.com/). FindItEasy does not require to instal any other external library.
-In order to generate the input files, the user has to create the masonry structure as an assemblage of rigid blocks. These lasts are called "Box element" in Rhino, the user can create its structure using as many box elements as he wishes without any constraints about their relative location. When creating the model in Rhino, the user can use "move" and "copy"  but not "mirror" or "rotate" commands, otherwise the algorithm will not work (further development). Once the model is ready, the user simply needs to write "RunPythonscript" in the command bar and select "FindItEasy3D" in the proper folder. Doing so the algorithm will directly start asking for the used unit of measure, which can be: meter, centimetres or millimetres (extremely useful to set a proper tolerance for detecting the contact interfaces).
+In order to generate the input files, the user has to create the masonry structure as an assemblage of rigid blocks. These lasts are called "Box element" in Rhino, the user can create its structure using as many box elements as he wishes without any constraints about their relative location. When creating the model in Rhino, the user can use "move" and "copy"  but not "mirror" or "rotate" commands, otherwise the algorithm will not work (further development). Once the model is ready, the user simply needs to write "RunPythonscript" in the command bar and select "FindItEasy3D" in the proper folder. Doing so the algorithm will directly start, asking for the used unit of measure, which can be: meter, centimetres or millimetres (extremely useful to set a proper tolerance for detecting the contact interfaces).
 The number of blocks in the structure and the contact interfaces for each plane will be displayed in the command line, then, in the same folder of the algorithm, FindItEasy3D will automatically create the input file for the implemented structural analysis programs.
       
 
@@ -38,14 +38,18 @@ The current version of the algorithm provides the input file for the following s
 * [3DEC](https://www.itascacg.com/software/3dec) software for three-dimensional numerical modeling for masonry
 * [OpenSees](http://opensees.berkeley.edu/) software framework to simulate the performance of structural systems subjected to earthquakes (coming soon)
 
-# Benchmarking of the code 
-In order to verify the reliability of the code to derive the correct structural model, different case studies have been tested using the various structural analysis programs. --> I think this is a benchmarking that we can only do for LiABlock and for OpenSees (not for 3Dec because we do not have it)
+# Benchmarking of the code for LiaBlock_3D
+In order to verify the reliability of the code to derive the correct structural model, different examples already tested and published in [1] are here reported.
+
+<p align="center"> <img
+src="https://user-images.githubusercontent.com/51320592/60103480-f46d4580-975f-11e9-9a32-902b1406ecc8.jpg" width="850" /> 
+<\p>
+<p align="center">
+<i> In-plane loaded masonry walls: Example no. 4 on the left, Example no. 6 on the left [1] </i>
 
 The results obtained through the algorithm are consistent with those calculated manually, in terms of both load collapse multiplier and predicted failure mode. Thus, the algorithm is able to correctly detect all the contact interfaces drawn in the 3D model in Rhino. 
-<p align="center"> <img
-src="https://user-images.githubusercontent.com/51320592/58894990-45ef5b00-86f3-11e9-818e-da53fa47fda9.jpg" width="850" /> <\p>
-<p align="center">
-<i>Wall panel specimen S23: Rhino_3D model (left), LiABlock predicted failure mode (right)</i>
+
+[[1] Limit analysis of 3D masonry block structures with non-associative frictional joints using cone programming](https://www.sciencedirect.com/science/article/pii/S0045794914001540)
 
 # Further development of the code
 * Modeling of domes and arches
