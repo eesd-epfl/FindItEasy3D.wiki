@@ -45,7 +45,13 @@ In order to verify the reliability of the code to derive the correct structural 
 src="https://user-images.githubusercontent.com/51320592/60103480-f46d4580-975f-11e9-9a32-902b1406ecc8.jpg" width="850" /> 
 <\p>
 <p align="center">
-<i> In-plane loaded masonry walls: Example no. 4 on the left, Example no. 6 on the left [1] </i>
+<i> In-plane loaded masonry walls: Example no. 4 on the left, Example no. 6 on the right [1] </i>
+
+<p align="center"> <img
+src="https://user-images.githubusercontent.com/51320592/60160358-7e1b2280-97f5-11e9-9802-ac8bd387bf81.jpg" width="850" /> 
+<\p>
+<p align="center">
+<i> Wall panel with one side wall on the left, wall panel with two sides walls on the right [1] </i>
 
 The results obtained through the algorithm are consistent with those calculated manually, in terms of both load collapse multiplier and predicted failure mode. Thus, the algorithm is able to correctly detect all the contact interfaces drawn in the 3D model in Rhino. 
 
