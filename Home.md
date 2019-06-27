@@ -32,7 +32,7 @@ In order to generate the input files, the user has to create the masonry structu
 The number of blocks in the structure and the contact interfaces for each plane will be displayed in the command line, then, in the same folder of the algorithm, FindItEasy3D will automatically create the input file for the implemented structural analysis programs.
 
 ### LiaBlock3D input file
-FinditEasy3D will generate a text file named "LiAInputFile.txt". The software under consideration requires an excel file with all the geometrical information about the model. In order to have a compatible input file, the user has to simply copy and paste all the data in the text file in an excel sheet, after this, it is necessary to use "Find and Select" command to change "&" symbol with "'". Doing so it will be possible to build and run your model in LiaBlock3D, for further information about the use of the software follow its manual
+FinditEasy3D will generate a text file named "LiAInputFile.txt". The software under consideration requires an excel file with all the geometrical information about the model. In order to have a compatible input file, the user has to simply copy and paste all the data in the text file in an excel sheet, after this, it is necessary to use "Find and Select" command to change "&" symbol with "'". Doing so it will be possible to build and run your model in LiaBlock3D, for further information about the use of the software please follow its [manual](https://github.com/eesd-epfl/FindItEasy3D/blob/master/LiaBlock3D/Manual/LiABlock_3D%20Getting%20started.pdf)
       
 
 # List of compatible structural analysis programs
