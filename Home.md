@@ -30,6 +30,9 @@ The code comprises the following main blocks:
 As a first step, in order to run the algorithm, it is necessary to download and install [Rhino](https://www.rhino3d.com/). FindItEasy does not require to instal any other external library.
 In order to generate the input files, the user has to create the masonry structure as an assemblage of rigid blocks. These lasts are called "Box element" in Rhino, the user can create its structure using as many box elements as he wishes without any constraints about their relative location. When creating the model in Rhino, the user can use "move" and "copy"  but not "mirror" or "rotate" commands, otherwise the algorithm will not work (further development). Once the model is ready, the user simply needs to write "RunPythonscript" in the command bar and select "FindItEasy3D" in the proper folder. Doing so the algorithm will directly start, asking for the used unit of measure, which can be: meter, centimetres or millimetres (extremely useful to set a proper tolerance for detecting the contact interfaces).
 The number of blocks in the structure and the contact interfaces for each plane will be displayed in the command line, then, in the same folder of the algorithm, FindItEasy3D will automatically create the input file for the implemented structural analysis programs.
+
+### LiaBlock3D input file
+FinditEasy3D will generate a text file named "LiAInputFile.txt". The software under consideration requires an excel file with all the geometrical information about the model. In order to have a compatible input file, the user has to simply copy and paste all the data in the text file in an excel sheet, after this, it is necessary to use "Find and Select" command to change "&" symbol with "'". Doing so it will be possible to build and run your model in LiaBlock3D, for further information about the use of the software follow its manual
       
 
 # List of compatible structural analysis programs
