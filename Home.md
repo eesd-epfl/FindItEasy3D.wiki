@@ -42,25 +42,25 @@ The current version of the algorithm provides the input file for the following s
 * [OpenSees](http://opensees.berkeley.edu/) software framework to simulate the performance of structural systems subjected to earthquakes (coming soon)
 
 # Benchmarking of the code for LiaBlock_3D
-In order to verify the reliability of the code to derive the correct structural model, different examples already tested and published in [1] are here reported.
+In order to verify the reliability of the code to derive the correct structural model, different examples already tested and published in [1] are here reproduced.
 
 <p align="center"> <img
 src="https://user-images.githubusercontent.com/51320592/60103480-f46d4580-975f-11e9-9a32-902b1406ecc8.jpg" width="850" /> 
 <\p>
 <p align="center">
-<i> In-plane loaded masonry walls: Example no. 4 on the left, Example no. 6 on the right [1] </i>
+<i> In-plane loaded masonry walls - Example 4 (left), Example 6 (right) </i>
 
 <p align="center"> <img
 src="https://user-images.githubusercontent.com/51320592/60175851-05c45980-9815-11e9-8362-4189a25a9c78.jpg" width="550" /> 
 <\p>
 <p align="center">
-<i> Wall panel with one side wall, Example S12 [1] </i>
+<i> Wall panel with one side wall - Example S12 </i>
 
 <p align="center"> <img
 src="https://user-images.githubusercontent.com/51320592/60175941-3c9a6f80-9815-11e9-9ff7-2bcc2e77ba22.jpg" width="550" /> 
 <\p>
 <p align="center">
-<i> Wall panel with two side wall, Example S23  [1] </i>
+<i> Wall panel with two side wall - Example S23 </i>
 
 The results obtained through the algorithm are consistent with those calculated manually, in terms of both load collapse multiplier and predicted failure mode. Thus, the algorithm is able to correctly detect all the contact interfaces drawn in the 3D model in Rhino. 
 
