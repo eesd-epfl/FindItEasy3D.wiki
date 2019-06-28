@@ -1,14 +1,28 @@
-/*Welcome to FindItEasy3D, a geometry generator for 3D simplified micro models for masonry structures !*/
+### Welcome to FindItEasy3D, a geometry generator for 3D simplified micro models for masonry structures
 
-style { 
-	color: red; /* the font color is set to red */
-} 
-
-# General description of the code
-FindItEasy3D is an algorithm developed in [Rhino.Pyton](https://developer.rhino3d.com/guides/rhinopython/what-is-rhinopython/#where-can-you-use-python-in-rhino) which makes use of a 3D model of a masonry structure developed in [Rhino](https://www.rhino3d.com/) to generate an input file for detailed micro-models using various structural analysis programs.
+FindItEasy3D is an algorithm developed in [Rhino.Pyton](https://developer.rhino3d.com/guides/rhinopython/what-is-rhinopython/#where-can-you-use-python-in-rhino) which makes use of a 3D model of a masonry structure developed in [Rhino](https://www.rhino3d.com/) to generate an input file for detailed micro-models using various structural analysis packages.
 
 # Why do we develop this code?
 As computational power increases the analysis of 3D simplified micro-models of entire masonry buildings becomes increasingly feasible. In simplified micro-models, the blocks are modelled as individual units while the mortar joints are represented by interfaces or zero-length springs. Rhino allows to create the geometry of such 3D models relatively easily and fast. What is missing is an algorithm that transforms the geometric model into a finite element or discrete element model that can be analysed with common structural analysis programs. 
+
+# List of compatible structural analysis programs
+The current version of the algorithm provides the input file for the following structural analysis programs:
+* [LiaBlock_3D](https://doi.org/10.1080/15583058.2018.1509155) software for the analysis of collapse mechanisms of masonry structure.
+* [3DEC](https://www.itascacg.com/software/3dec) software for three-dimensional numerical modeling for masonry
+* [OpenSees](http://opensees.berkeley.edu/) software framework to simulate the performance of structural systems subjected to earthquakes (coming soon)
+
+
+
+# How to use it
+As a first step, in order to run the algorithm, it is only necessary to download and install [Rhino](https://www.rhino3d.com/), the algorithm does not require to instal any other external library.
+In order to generate the input files, the user has to create the masonry structure as an assemblage of rigid blocks. These lasts are called "Box element" in Rhino, the user can create its structure using as many box elements as he wishes without any constraints about their relative location. When creating the model in Rhino, the user can use "move" and "copy"  but not "mirror" or "rotate" commands, otherwise the algorithm will not work (further development). Once the model is ready, the user simply needs to write "RunPythonscript" in the command bar and select "FindItEasy3D" in the proper folder. Doing so the algorithm will directly start, asking for the used unit of measure, which can be: meter, centimetres or millimetres (extremely useful to set a proper tolerance for detecting the contact interfaces).
+The number of blocks in the structure and the contact interfaces for each plane will be displayed in the command line, then, in the same folder of the algorithm, FindItEasy3D will automatically create the input file for the implemented structural analysis programs.
+
+![ezgif com-video-to-gif](https://user-images.githubusercontent.com/51320592/60333770-2ec22700-999a-11e9-8bef-6c4abeb401e9.gif)
+
+### LiaBlock3D input file
+FinditEasy3D will generate a text file named "LiAInputFile.txt". The software under consideration requires an excel file with all the geometrical information about the model. In order to have a compatible input file, the user has to simply copy and paste all the data in the text file in an excel sheet, after this, it is necessary to use "Find and Select" command to change "&" symbol with "'". Doing so it will be possible to build and run your model in LiaBlock3D, for further information about the use of the software please follow its [manual](https://github.com/eesd-epfl/FindItEasy3D/blob/master/LiaBlock3D/Manual/LiABlock_3D%20Getting%20started.pdf)
+      
 
 
 # Structure of the code
@@ -30,20 +44,8 @@ The code comprises the following main blocks:
       1. LiaBlock_3D input file
       1. 3DEC input file
 
-# How to use it
-As a first step, in order to run the algorithm, it is necessary to download and install [Rhino](https://www.rhino3d.com/). FindItEasy does not require to instal any other external library.
-In order to generate the input files, the user has to create the masonry structure as an assemblage of rigid blocks. These lasts are called "Box element" in Rhino, the user can create its structure using as many box elements as he wishes without any constraints about their relative location. When creating the model in Rhino, the user can use "move" and "copy"  but not "mirror" or "rotate" commands, otherwise the algorithm will not work (further development). Once the model is ready, the user simply needs to write "RunPythonscript" in the command bar and select "FindItEasy3D" in the proper folder. Doing so the algorithm will directly start, asking for the used unit of measure, which can be: meter, centimetres or millimetres (extremely useful to set a proper tolerance for detecting the contact interfaces).
-The number of blocks in the structure and the contact interfaces for each plane will be displayed in the command line, then, in the same folder of the algorithm, FindItEasy3D will automatically create the input file for the implemented structural analysis programs.
 
-### LiaBlock3D input file
-FinditEasy3D will generate a text file named "LiAInputFile.txt". The software under consideration requires an excel file with all the geometrical information about the model. In order to have a compatible input file, the user has to simply copy and paste all the data in the text file in an excel sheet, after this, it is necessary to use "Find and Select" command to change "&" symbol with "'". Doing so it will be possible to build and run your model in LiaBlock3D, for further information about the use of the software please follow its [manual](https://github.com/eesd-epfl/FindItEasy3D/blob/master/LiaBlock3D/Manual/LiABlock_3D%20Getting%20started.pdf)
-      
 
-# List of compatible structural analysis programs
-The current version of the algorithm provides the input file for the following structural analysis programs:
-* [LiaBlock_3D](https://doi.org/10.1080/15583058.2018.1509155) software for the analysis of collapse mechanisms of masonry structure.
-* [3DEC](https://www.itascacg.com/software/3dec) software for three-dimensional numerical modeling for masonry
-* [OpenSees](http://opensees.berkeley.edu/) software framework to simulate the performance of structural systems subjected to earthquakes (coming soon)
 
 # Benchmarking of the code for LiaBlock_3D
 In order to verify the reliability of the code to derive the correct structural model, different examples already tested and published in [1] are here reproduced.
