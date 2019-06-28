@@ -14,18 +14,27 @@ The current version of the algorithm provides the input file for the following s
 
 
 # How to use it
-As a first step, in order to run the algorithm, it is only necessary to download and install [Rhino](https://www.rhino3d.com/), the algorithm does not require to instal any other external library.
-In order to generate the input files, the user has to create the masonry structure as an assemblage of rigid blocks. These lasts are called "Box element" in Rhino, the user can create its structure using as many box elements as he wishes without any constraints about their relative location. When creating the model in Rhino, the user can use "move" and "copy"  but not "mirror" or "rotate" commands, otherwise the algorithm will not work (further development). Once the model is ready, the user simply needs to write "RunPythonscript" in the command bar and select "FindItEasy3D" in the proper folder. Doing so the algorithm will directly start, asking for the used unit of measure, which can be: meter, centimetres or millimetres (extremely useful to set a proper tolerance for detecting the contact interfaces).
-The number of blocks in the structure and the contact interfaces for each plane will be displayed in the command line, then, in the same folder of the algorithm, FindItEasy3D will automatically create the input file for the implemented structural analysis programs.
+In order to run the algorithm, it is only necessary to download and install [Rhino](https://www.rhino3d.com/), FindItEasy3D does not require to instal any other external library.
+In order to generate the required input file, it is necessary to:
+1. Draw the model in Rhino
+1. Run the code in Python.Rhino
 
+## Draw the model in Rhino
+To create the geometrical model of your structure in Rhino, the user has to follow these instructions:
+* Use only "Box element" to draw the model 
+* Build the structure as an assemblage of rigid blocks
+* Draw the model in _mm._ _cm._ or _m._ 
+* Don't use "mirror" or "rotate" command
+* Use only one layer 
 
-<p align="center"> <img src="https://user-images.githubusercontent.com/51320592/60333770-2ec22700-999a-11e9-8bef-6c4abeb401e9.gif" width="650" /> <\p>
+### Example model in Rhino
+This example has the purpose to show the right and fastest way to draw your model in Rhino. Although its simplicity, the following example shows how to efficiently use some of the most useful commands like: "ArrayLinear", "BoxEdit","Copy" and "Move".
+  
+<p align="center"> <img src="https://user-images.githubusercontent.com/51320592/60333770-2ec22700-999a-11e9-8bef-6c4abeb401e9.gif" width="600" /> <\p>
 
-
-### LiaBlock3D input file
-FinditEasy3D will generate a text file named "LiAInputFile.txt". The software under consideration requires an excel file with all the geometrical information about the model. In order to have a compatible input file, the user has to simply copy and paste all the data in the text file in an excel sheet, after this, it is necessary to use "Find and Select" command to change "&" symbol with "'". Doing so it will be possible to build and run your model in LiaBlock3D, for further information about the use of the software please follow its [manual](https://github.com/eesd-epfl/FindItEasy3D/blob/master/LiaBlock3D/Manual/LiABlock_3D%20Getting%20started.pdf)
-      
-
+## Run the code in Python.Rhino
+Once the model is ready, the user simply needs to write "RunPythonscript" in the command bar and select "FindItEasy3D" in the proper folder. Doing so the algorithm will directly start, asking for the used unit of measure, where the user has to type according to its drawing "mm", "cm", "m". 
+At this point, the algorithm will print in the command line the total number of blocks detected and the contact interfaces for each plane. In the end, FindItEasy3D will create the input file for the implemented structural analysis program, stored in the same folder of the algorithm. 
 
 # Structure of the code
 The code comprises the following main blocks:
@@ -48,8 +57,11 @@ The code comprises the following main blocks:
 
 
 
-
-# Benchmarking of the code for LiaBlock_3D
+# LiaBlock3D
+## Input file 
+FinditEasy3D will generate a text file named "LiAInputFile.txt". The software under consideration requires an excel file with all the geometrical information about the model. In order to have a compatible input file, the user has to simply copy and paste all the data in the text file in an excel sheet, after this, it is necessary to use "Find and Select" command to change "&" symbol with "'". Doing so it will be possible to build and run your model in LiaBlock3D, for further information about the use of the software please follow its [manual](https://github.com/eesd-epfl/FindItEasy3D/blob/master/LiaBlock3D/Manual/LiABlock_3D%20Getting%20started.pdf)
+      
+## Benchmarking of the code
 In order to verify the reliability of the code to derive the correct structural model, different examples already tested and published in [1] are here reproduced.
 
 <p align="center"> <img
@@ -70,15 +82,9 @@ src="https://user-images.githubusercontent.com/51320592/60175941-3c9a6f80-9815-1
 <p align="center">
 <i> Wall panel with two side wall - Example S23 </i>
 
-The results obtained through the algorithm are consistent with those calculated manually, in terms of both load collapse multiplier and predicted failure mode. Thus, the algorithm is able to correctly detect all the contact interfaces drawn in the 3D model in Rhino. 
+The results obtained through the algorithm are equal with those calculated manually, in terms of both load collapse multiplier and predicted failure mode. Thus, the algorithm is able to correctly detect all the contact interfaces drawn in the 3D model in Rhino. 
 
 [[1] Limit analysis of 3D masonry block structures with non-associative frictional joints using cone programming](https://www.sciencedirect.com/science/article/pii/S0045794914001540)
-
-# Further development of the code
-* Modeling of domes and arches
-* Possibility to use CAD programs to develop the 3D model
-* Implement an input file for OpenSees  
-# Example models
 
 # Acknowledgements
 
