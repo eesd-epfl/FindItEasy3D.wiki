@@ -1,4 +1,8 @@
-Welcome to FindItEasy3D, a geometry generator for 3D simplified micro models for masonry structures !
+/*Welcome to FindItEasy3D, a geometry generator for 3D simplified micro models for masonry structures !*/
+
+style { 
+	color: red; /* the font color is set to red */
+} 
 
 # General description of the code
 FindItEasy3D is an algorithm developed in [Rhino.Pyton](https://developer.rhino3d.com/guides/rhinopython/what-is-rhinopython/#where-can-you-use-python-in-rhino) which makes use of a 3D model of a masonry structure developed in [Rhino](https://www.rhino3d.com/) to generate an input file for detailed micro-models using various structural analysis programs.
