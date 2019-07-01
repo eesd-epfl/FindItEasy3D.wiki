@@ -90,3 +90,19 @@ The results obtained through the algorithm are equal with those calculated manua
 
 We are grateful to Prof. [Francesco Portioli](https://www.docenti.unina.it/#!/professor/4652414e434553434f2050414f4c4f20414e544f4e494f504f5254494f4c49505254464e433732503137483739334c/riferimenti) (University of Naples Federico II) for his technical support in using LiABlock_3D and for providing us with examples of an input file allowing us to validate the script.
 
+# 3DEC
+As already anticipated, FindItEasy3D gives as output a text file containing all the information about the geometry of the model compatible with 3DEC software. The above-mentioned file is named "3DECInputFile" and stored in the same folder of the algorithm. In the following, it is possible to find an example of the algorithm applied to a structure composed by:
+* 1340 Block Elements
+* 9360 Contact interfaces        
+
+<p align="center"> <img
+src="https://user-images.githubusercontent.com/51320592/60419872-9967a280-9be6-11e9-9f18-46e1861a3d64.JPG" width="850" /> 
+<\p>
+<p align="center">
+<i> Example structure: model in Rhino6 </i>
+
+<p align="center"> <img
+src="https://user-images.githubusercontent.com/51320592/60419749-573e6100-9be6-11e9-9b25-90ac4ed95813.PNG" width="850" /> 
+<\p>
+<p align="center">
+<i> Example structure: model in 3DEC </i>
