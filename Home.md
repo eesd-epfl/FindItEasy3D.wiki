@@ -86,7 +86,7 @@ The results obtained through the algorithm are equal with those calculated manua
 
 [[1] Limit analysis of 3D masonry block structures with non-associative frictional joints using cone programming](https://www.sciencedirect.com/science/article/pii/S0045794914001540)
 
-# Acknowledgements
+##  Acknowledgements
 
 We are grateful to Prof. [Francesco Portioli](https://www.docenti.unina.it/#!/professor/4652414e434553434f2050414f4c4f20414e544f4e494f504f5254494f4c49505254464e433732503137483739334c/riferimenti) (University of Naples Federico II) for his technical support in using LiABlock_3D and for providing us with examples of an input file allowing us to validate the script.
 
