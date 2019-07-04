@@ -57,50 +57,48 @@ The code consists of the following steps:
 
 # LiaBlock3D
 ## Input file 
-FinditEasy3D will generate a text file named "LiAInputFile.txt". The software under consideration requires an excel file with all the geometrical information about the model. In order to have a compatible input file, the user has to simply copy and paste all the data in the text file in an excel sheet, after this, it is necessary to use "Find and Select" command to change "&" symbol with "'". Doing so it will be possible to build and run your model in LiaBlock3D, for further information about the use of the software please follow its [manual](https://github.com/eesd-epfl/FindItEasy3D/blob/master/LiaBlock3D/Manual/LiABlock_3D%20Getting%20started.pdf)
+FinditEasy3D creates a txt-file named "LiAInputFile.txt" including all the information needed to generate the geometry of your 3D block structure into LiaBlock3D. LiaBlock3D requires nonetheless an excel file to run a simulation. This excel file can be created simply by copying and pasting the content of the txt-file into an excel spreadsheet.  Another step is required before running the excel file by Lia: through the "Find and Select" excel command, replace the "&" symbol with the "'" symbol. Doing so, it will be possible to build and run your model into LiaBlock3D. For further information about the use of the software please follow the [manual](https://github.com/eesd-epfl/FindItEasy3D/blob/master/LiaBlock3D/Manual/LiABlock_3D%20Getting%20started.pdf).
       
-## Benchmarking of the code
-In order to verify the reliability of the code to derive the correct structural model, different examples already tested and published in [1] are here reproduced.
+## Benchmarking of the algorithm
+The algorithm allowed us to reproduced different structural examples already tested and published in the literature [1].
 
 <p align="center"> <img
-src="https://user-images.githubusercontent.com/51320592/60103480-f46d4580-975f-11e9-9a32-902b1406ecc8.jpg" width="850" /> 
+src="https://user-images.githubusercontent.com/51320592/60103480-f46d4580-975f-11e9-9a32-902b1406ecc8.jpg" width="750" /> 
 <\p>
 <p align="center">
 <i> In-plane loaded masonry walls - Example 4 (left), Example 6 (right) </i>
 
 <p align="center"> <img
-src="https://user-images.githubusercontent.com/51320592/60175851-05c45980-9815-11e9-8362-4189a25a9c78.jpg" width="550" /> 
+src="https://user-images.githubusercontent.com/51320592/60175851-05c45980-9815-11e9-8362-4189a25a9c78.jpg" width="450" /> 
 <\p>
 <p align="center">
-<i> Wall panel with one side wall - Example S12 </i>
+<i> Masonry wall with one side wall - Example S12 </i>
 
 <p align="center"> <img
-src="https://user-images.githubusercontent.com/51320592/60175941-3c9a6f80-9815-11e9-9ff7-2bcc2e77ba22.jpg" width="550" /> 
+src="https://user-images.githubusercontent.com/51320592/60175941-3c9a6f80-9815-11e9-9ff7-2bcc2e77ba22.jpg" width="450" /> 
 <\p>
 <p align="center">
-<i> Wall panel with two side wall - Example S23 </i>
-
-The results obtained through the algorithm are equal with those calculated manually, in terms of both load collapse multiplier and predicted failure mode. Thus, the algorithm is able to correctly detect all the contact interfaces drawn in the 3D model in Rhino. 
+<i> Masonry wall with two side walls - Example S23 </i>
 
 [[1] Limit analysis of 3D masonry block structures with non-associative frictional joints using cone programming](https://www.sciencedirect.com/science/article/pii/S0045794914001540)
 
-##  Acknowledgements
-
-We are grateful to Prof. [Francesco Portioli](https://www.docenti.unina.it/#!/professor/4652414e434553434f2050414f4c4f20414e544f4e494f504f5254494f4c49505254464e433732503137483739334c/riferimenti) (University of Naples Federico II) for his technical support in using LiABlock_3D and for providing us with examples of an input file allowing us to validate the script.
-
 # 3DEC
-As already anticipated, FindItEasy3D gives as output a text file containing all the information about the geometry of the model compatible with 3DEC software. The above-mentioned file is named "3DECInputFile" and stored in the same folder of the algorithm. In the following, it is possible to find an example of the algorithm applied to a structure composed by:
-* 1340 Block Elements
-* 9360 Contact interfaces        
+FindItEasy3D gives you as output a txt-file containing all the code needed to re-create the geometry of the structure into the software 3DEC (Itasca). The file is named "3DECInputFile.txt" and is stored in the same folder than the algorithm. 
+
+The algorithm allowed us to generate automatically the structure of this complex masonry building, composed by 1340 blocks and 9360 interfaces!        
 
 <p align="center"> <img
 src="https://user-images.githubusercontent.com/51320592/60419872-9967a280-9be6-11e9-9f18-46e1861a3d64.JPG" width="850" /> 
 <\p>
 <p align="center">
-<i> Example structure: model in Rhino6 </i>
+<i> Sketched Rhino structure </i>
 
 <p align="center"> <img
 src="https://user-images.githubusercontent.com/51320592/60419749-573e6100-9be6-11e9-9b25-90ac4ed95813.PNG" width="850" /> 
 <\p>
 <p align="center">
-<i> Example structure: model in 3DEC </i>
+<i> Generated 3DEC model </i>
+
+##  Acknowledgements
+
+We are grateful to Prof. [Francesco Portioli](https://www.docenti.unina.it/#!/professor/4652414e434553434f2050414f4c4f20414e544f4e494f504f5254494f4c49505254464e433732503137483739334c/riferimenti) (University of Naples Federico II) for his technical support in using LiABlock_3D and for providing us with examples of an input file allowing us to validate the script.
