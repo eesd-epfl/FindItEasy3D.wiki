@@ -1,60 +1,58 @@
-### Welcome to FindItEasy3D, a geometry generator for 3D simplified micro models for masonry structures
+### Welcome to FindItEasy3D, a geometry generator for 3D simplified micro-models for masonry structures
 
-FindItEasy3D is an algorithm developed in [Rhino.Pyton](https://developer.rhino3d.com/guides/rhinopython/what-is-rhinopython/#where-can-you-use-python-in-rhino) which makes use of a 3D model of a masonry structure developed in [Rhino](https://www.rhino3d.com/) to generate an input file for detailed micro-models using various structural analysis packages.
+FindItEasy3D is an algorithm developed in [Rhino.Pyton](https://developer.rhino3d.com/guides/rhinopython/what-is-rhinopython/#where-can-you-use-python-in-rhino) which makes use of a 3D model of a masonry structure developed in [Rhino](https://www.rhino3d.com/) to generate an input file for simplified micro-models using various structural analysis packages.
 
 # Why do we develop this code?
-As computational power increases the analysis of 3D simplified micro-models of entire masonry buildings becomes increasingly feasible. In simplified micro-models, the blocks are modelled as individual units while the mortar joints are represented by interfaces or zero-length springs. Rhino allows to create the geometry of such 3D models relatively easily and fast. What is missing is an algorithm that transforms the geometric model into a finite element or discrete element model that can be analysed with common structural analysis programs. 
+As computational power increases the analysis of 3D simplified micro-models of entire masonry buildings becomes more and more feasible. In simplified micro-models, the masonry units are modelled as individual blocks and the mortar joints are modelled as interfaces. Rhino allows one to create the geometry of such 3D block structures relatively easily and fast. What is missing is an algorithm that transforms the geometric model sketched in Rhino into a finite element or discrete element model that can be analysed with common structural analysis programs. 
 
 # List of compatible structural analysis programs
-The current version of the algorithm provides the input file for the following structural analysis programs:
-* [LiaBlock_3D](https://doi.org/10.1080/15583058.2018.1509155) software for the analysis of collapse mechanisms of masonry structure.
-* [3DEC](https://www.itascacg.com/software/3dec) software for three-dimensional numerical modeling for masonry
-* [OpenSees](http://opensees.berkeley.edu/) software framework to simulate the performance of structural systems subjected to earthquakes (coming soon)
-
+The current version of the algorithm provides you with the input file for the following structural analysis programs:
+* [LiaBlock_3D](https://doi.org/10.1080/15583058.2018.1509155), a software for the analysis of the collapse mechanisms of masonry structure, developed at the Naples University "Federico II" 
+* [3DEC](https://www.itascacg.com/software/3dec), a software for three-dimensional discrete element modelling of masonry, developed by Itasca
+* [OpenSees](http://opensees.berkeley.edu/) (coming soon), an open source finite element package containing a vast library of elements, some of which can be used for the analysis of simplified micro-models for masonry
 
 
 # How to use it
-In order to run the algorithm, it is only necessary to download and install [Rhino](https://www.rhino3d.com/), FindItEasy3D does not require to instal any other external library.
-In order to generate the required input file, it is necessary to:
-1. Draw the model in Rhino
-1. Run the code in Python.Rhino
+In order to run the algorithm, you need to install [Rhino](https://www.rhino3d.com/). FindItEasy3D makes use of the internal libraries of Rhino only, and does not require the installation of any other external libraries.
+In order to generate the input file of a block structure, it is necessary to:
+1. Draw the structure in Rhino
+1. Run the algorithm via the Rhino command line
 
-## Draw the model in Rhino
-To create the geometrical model of your structure in Rhino, the user has to follow these instructions:
-* Use only "Box element" to draw the model 
-* Build the structure as an assemblage of rigid blocks
+## 1. Draw the structure in Rhino
+To create the geometrical model of your structure in Rhino, follow these instructions:
+* Build the structure as an assembly of blocks
+* Use only "Box element" to draw the blocks
 * Draw the model in _mm._ _cm._ or _m._ 
-* Don't use "mirror" or "rotate" command
-* Use only one layer 
+* Don't use the "mirror" or the "rotate" commands
+* Use only one layer to create the model 
 
-### Example model in Rhino
-This example has the purpose to show the right and fastest way to draw your model in Rhino. Although its simplicity, the following example shows how to efficiently use some of the most useful commands like: "ArrayLinear", "BoxEdit","Copy" and "Move".
+### Example of a block structure in Rhino
+This example has the purpose to show you the right and fastest way to draw a block structure in Rhino. Using commands such as "ArrayLinear", "BoxEdit", "Copy" and "Move" makes this task particularly simple and efficient! 
   
 <p align="center"> <img src="https://user-images.githubusercontent.com/51320592/60333770-2ec22700-999a-11e9-8bef-6c4abeb401e9.gif" width="600" /> <\p>
 
-## Run the code in Python.Rhino
-Once the model is ready, the user simply needs to write "RunPythonscript" in the command bar and select "FindItEasy3D" in the proper folder. Doing so the algorithm will directly start, asking for the used unit of measure, where the user has to type according to its drawing "mm", "cm", "m". 
-At this point, the algorithm will print in the command line the total number of blocks detected and the contact interfaces for each plane. In the end, FindItEasy3D will create the input file for the implemented structural analysis program, stored in the same folder of the algorithm. 
+## 2. Run the algorithm via the Rhino command line
+Once the model is ready, you need to write "RunPythonscript" in the command line and select "FindItEasy3D.py" from the folder where the python file containing the algorithm is located. Doing so, the algorithm will start working directly, asking you for the used units: at this point type "mm", "cm", "m" in the command line according to what you have used in your drawing, and press enter. 
+Once the units are implemented, the algorithm will start detecting the blocks and the interfaces of the 3D block structure that you have sketched. It will print in the command line the total number of blocks and the contact interfaces that it detected. FindItEasy3D will finish the job by creating the input file for the software that you need. The input files will be stored in the same folder where the algorithm is located. 
 
 # Structure of the code
-The code comprises the following main blocks:
+The code consists of the following steps:
 
-1. __Extract geometrical information from the Rhino model__
+1. __Extract the geometry from the Rhino model__
    1. Select all the "Box type" elements
    1. Assign an ID to each block 
-   1. Explode the selected blocks 
-   1. Extract dimensions, centre coordinates and volume 
- 1. __Find contact pairs ID for all the faces for each block__   
-    1. Define contact pairs for the faces in xy-plane
-    1. Define contact pairs for the faces in yz-plane
-    1. Define contact pairs for the faces in xz-plane
-  1. __Define and sort the coordinates of all the detected points__  
+   1. Extract the dimension, coordinates of the centre of mass and volume of each block 
+ 1. __Find the contact pairs among all blocks__   
+    1. Define contact pairs for the block faces belonging to the xy-plane
+    1. Define contact pairs for the block faces belonging to the yz-plane
+    1. Define contact pairs for the block faces belonging to the xz-plane
+  1. __Find the contact points__  
      1. Define and sort the contact points for each contact pair
-     1. Define and sort the vertices coordinates
+     1. Define and sort the vertices of each interface
    1. __Generate the input file__  
-      1. LiaBlock_3D input file
-      1. 3DEC input file
-
+      1. Create the input file for LiaBlock_3D 
+      1. for 3DEC 
+      1. and for OpenSees (coming soon)
 
 
 # LiaBlock3D
