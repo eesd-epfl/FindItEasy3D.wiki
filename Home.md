@@ -3,7 +3,7 @@
 FindItEasy3D is an algorithm developed in [Rhino.Pyton](https://developer.rhino3d.com/guides/rhinopython/what-is-rhinopython/#where-can-you-use-python-in-rhino) which makes use of a 3D model of a masonry structure developed in [Rhino](https://www.rhino3d.com/) to generate an input file for simplified micro-models using various structural analysis packages.
 
 # Why do we develop this code?
-As computational power increases the analysis of 3D simplified micro-models of entire masonry buildings becomes more and more feasible. In simplified micro-models, the masonry units are modelled as individual blocks and the mortar joints are modelled as interfaces. Rhino allows one to create the geometry of such 3D block structures relatively easily and fast. What is missing is an algorithm that transforms the geometric model sketched in Rhino into a finite element or discrete element model that can be analysed with common structural analysis programs. 
+As computational power increases the analysis of 3D simplified micro-models of entire masonry buildings becomes more and more feasible. In simplified micro-models, the masonry units are modelled as individual blocks and the mortar joints are modelled as interfaces. Rhino allows you to create the geometry of such 3D block structures relatively easily and fast. What is missing is an algorithm that transforms the geometric model sketched in Rhino into a finite element or discrete element model that can be analysed with common structural analysis programs. 
 
 # List of compatible structural analysis programs
 The current version of the algorithm provides you with the input file for the following structural analysis programs:
@@ -14,8 +14,8 @@ The current version of the algorithm provides you with the input file for the fo
 
 # How to use it
 In order to run the algorithm, you need to install [Rhino](https://www.rhino3d.com/). FindItEasy3D makes use of the internal libraries of Rhino only, and does not require the installation of any other external libraries.
-In order to generate the input file of a block structure, it is necessary to:
-1. Draw the structure in Rhino
+In order to generate the input file of a block structure, you have to:
+1. Draw the structure that you intend to analyse in Rhino
 1. Run the algorithm via the Rhino command line
 
 ## 1. Draw the structure in Rhino
@@ -27,7 +27,7 @@ To create the geometrical model of your structure in Rhino, follow these instruc
 * Use only one layer to create the model 
 
 ### Example of a block structure in Rhino
-This example has the purpose to show you the right and fastest way to draw a block structure in Rhino. Using commands such as "ArrayLinear", "BoxEdit", "Copy" and "Move" makes this task particularly simple and efficient! 
+This example illustrates the right and fastest way to draw a block structure in Rhino. Using commands such as "ArrayLinear", "BoxEdit", "Copy" and "Move" makes this task particularly simple and efficient! 
   
 <p align="center"> <img src="https://user-images.githubusercontent.com/51320592/60333770-2ec22700-999a-11e9-8bef-6c4abeb401e9.gif" width="600" /> <\p>
 
