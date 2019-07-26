@@ -88,13 +88,13 @@ FindItEasy3D gives you as output a txt-file containing all the code needed to re
 The algorithm allowed us to generate automatically the structure of this complex masonry building, composed by 1340 blocks and 9360 interfaces!        
 
 <p align="center"> <img
-src="https://user-images.githubusercontent.com/51320592/60419872-9967a280-9be6-11e9-9f18-46e1861a3d64.JPG" width="850" /> 
+src="https://user-images.githubusercontent.com/51320592/61935381-aaf45e00-af8a-11e9-9c7d-6a07ef2429ec.png" width="850" /> 
 <\p>
 <p align="center">
 <i> Sketched Rhino structure </i>
 
 <p align="center"> <img
-src="https://user-images.githubusercontent.com/51320592/60419749-573e6100-9be6-11e9-9b25-90ac4ed95813.PNG" width="850" /> 
+src="https://user-images.githubusercontent.com/51320592/61935498-eee76300-af8a-11e9-8b6f-f9ce051deee9.png" width="850" /> 
 <\p>
 <p align="center">
 <i> Generated 3DEC model </i>
