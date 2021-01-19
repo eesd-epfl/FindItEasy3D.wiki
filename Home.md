@@ -6,7 +6,7 @@ FindItEasy3D is an algorithm developed in [Rhino.Pyton](https://developer.rhino3
 ### Main contributors
 
 Giuseppe Sardano (EPFL),
-Michele Godio (EPFL),
+Michele Godio (RISE, former EPFL),
 Katrin Beyer (EPFL)
 
 ### Contact us
