@@ -5,12 +5,12 @@ FindItEasy3D is an algorithm developed in [Rhino.Pyton](https://developer.rhino3
 
 ### Main contributors
 
-Giuseppe Sardano (EPFL)
+Giuseppe Sardano (EPFL),
 Michele Godio (EPFL)
 
 ### Contact us
 
-Do you want to contribute to the further development of this code? Let us know: michele.godio@ri.se
+Do you want to contribute to the further development of this code? Let us know: michele.godio@ri.se, katrin.beyer@epfl.ch
 
 # Why we developed this code
 As computational power increases the analysis of 3D simplified micro-models of entire masonry buildings becomes more and more feasible. In simplified micro-models, the masonry units are modelled as individual blocks and the mortar joints are modelled as interfaces. Rhino allows you to create the geometry of such 3D block structures relatively easily and fast. What is missing is an algorithm that transforms the geometric model sketched in Rhino into a finite element or discrete element model that can be analysed with common structural analysis programs. 
