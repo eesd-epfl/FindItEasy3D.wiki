@@ -1,8 +1,18 @@
-### Welcome to FindItEasy3D, a geometry generator for 3D simplified micro-models for masonry structures
+# FindItEasy3D
+## Geometry generator for 3D simplified micro-models for unreinforced masonry structures
 
 FindItEasy3D is an algorithm developed in [Rhino.Pyton](https://developer.rhino3d.com/guides/rhinopython/what-is-rhinopython/#where-can-you-use-python-in-rhino) which makes use of a 3D model of a masonry structure developed in [Rhino](https://www.rhino3d.com/) to generate an input file for simplified micro-models using various structural analysis packages.
 
-# Why do we develop this code?
+### Main contributors
+
+Giuseppe Sardano (EPFL)
+Michele Godio (EPFL)
+
+### Contact us
+
+Do you want to contribute to the further development of this code? Let us know: michele.godio@ri.se
+
+# Why we developed this code
 As computational power increases the analysis of 3D simplified micro-models of entire masonry buildings becomes more and more feasible. In simplified micro-models, the masonry units are modelled as individual blocks and the mortar joints are modelled as interfaces. Rhino allows you to create the geometry of such 3D block structures relatively easily and fast. What is missing is an algorithm that transforms the geometric model sketched in Rhino into a finite element or discrete element model that can be analysed with common structural analysis programs. 
 
 # List of compatible structural analysis programs
@@ -55,7 +65,7 @@ The code consists of the following steps:
       1. and for OpenSees (coming soon)
 
 
-# LiaBlock3D
+# Use with LiaBlock3D
 ## Input file 
 FinditEasy3D creates a txt-file named "LiAInputFile.txt" including all the information needed to generate the geometry of your 3D block structure into LiaBlock3D. LiaBlock3D requires nonetheless an excel file to run a simulation. This excel file can be created simply by copying and pasting the content of the txt-file into an excel spreadsheet.  Another step is required before running the excel file by Lia: through the "Find and Select" excel command, replace the "&" symbol with the "'" symbol. Doing so, it will be possible to build and run your model into LiaBlock3D. For further information about the use of the software please follow the [manual](https://github.com/eesd-epfl/FindItEasy3D/blob/master/LiaBlock3D/Manual/LiABlock_3D%20Getting%20started.pdf).
       
@@ -82,7 +92,7 @@ src="https://user-images.githubusercontent.com/51320592/60175941-3c9a6f80-9815-1
 
 [[1] Limit analysis of 3D masonry block structures with non-associative frictional joints using cone programming](https://www.sciencedirect.com/science/article/pii/S0045794914001540)
 
-# 3DEC
+# Use with 3DEC
 FindItEasy3D gives you as output a txt-file containing all the code needed to re-create the geometry of the structure into the software 3DEC (Itasca). The file is named "3DECInputFile.txt" and is stored in the same folder than the algorithm. 
 
 The algorithm allowed us to generate automatically the structure of this complex masonry building, composed by 1340 blocks and 9360 interfaces!        
